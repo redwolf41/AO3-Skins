@@ -1,9 +1,5 @@
 #inner {
   background: url("https://64.media.tumblr.com/532cdbb160334e8a57fd3d4ce4a7592d/262814d55012bd92-3e/s2048x3072/c24bddb6efacb028f19a4d3ade0425a38479240a.jpg");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-position: center;
 }
 
 #header {
